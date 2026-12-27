@@ -10,7 +10,7 @@ test('screenshot', async({page}) =>{
 
 })
 
-test.only(' failure screenshot', async({page}) =>{
+test('failure screenshot', async({page}) =>{
 
 await page.goto("https://www.demoblaze.com/");
 await page.getByRole('link', { name: 'Log in' }).click();
