@@ -26,12 +26,12 @@ test('radio button', async ({page}) => {
 
 })
 
-test('checkbox', async ({page}) => {
+test.only('checkbox', async ({page}) => {
     await page.goto('https://testautomationpractice.blogspot.com/');
 
     const sunday:Locator= page.getByLabel("Sunday")
    await sunday.check();
-await expect(sunday).toBeChecked();
+await expect(sunda).toBeChecked();
 
 
   const days:string[]= ['Sunday', 'Monday', 'Tuesday',  'Wednesday', 'Thursday', 'Friday', 'Saturday'];

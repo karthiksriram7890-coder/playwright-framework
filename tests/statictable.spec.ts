@@ -44,7 +44,7 @@ for (let i = 1; i < await rows.count(); i++) {
 
 });
 
-test('paginator', async ({ page }) => {
+test.only('paginator', async ({ page }) => {
   await page.goto('https://testautomationpractice.blogspot.com/');
 
   const table:Locator = page.locator("table[name='BookTable']");
@@ -55,4 +55,3 @@ test('paginator', async ({ page }) => {
  
   const secondrowtext:String[]= await rows.nth(3).locator("td").allInnerTexts();
   console.log("second row :", secondrowtext);
-});

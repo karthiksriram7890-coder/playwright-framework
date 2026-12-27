@@ -1,6 +1,6 @@
 import{test, expect}from '@playwright/test';
 import { loginpage } from '../pages/loginpage'
-import { LoginData, readExcel } from '../utils/excelReader';
+import { LoginData, readExcel } from '../utils/excelreader';   
 
 
  const testdata:LoginData[] = readExcel('./test-data/logindata.xlsx', 'Users');
