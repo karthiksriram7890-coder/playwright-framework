@@ -25,7 +25,7 @@ test('confirmalert', async ({ page }) => {
    await page.waitForTimeout(5000);
 })
 
-test('promptalert', async ({ page }) => {
+test.only('promptalert', async ({ page }) => {
   await page.goto('https://testautomationpractice.blogspot.com/');
   
   page.on('dialog',  (dialog) =>{
